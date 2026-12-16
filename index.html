@@ -14,8 +14,8 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script>document.documentElement.classList.add('js')</script>
-  <script type="module" crossorigin src="/for-my-butkii-/assets/index-BbqHoVT9.js"></script>
-  <link rel="stylesheet" crossorigin href="/for-my-butkii-/assets/index-DF7B318f.css">
+  <script type="module" crossorigin src="/for-my-butkii-/assets/index-DHXkRNvq.js"></script>
+  <link rel="stylesheet" crossorigin href="/for-my-butkii-/assets/index-mfkE12Z6.css">
 </head>
 <body>
   <div id="welcomeScreen" class="welcome-screen">
@@ -50,6 +50,32 @@
     <button id="letterContinue">Continue to your surprise ❤️</button>
   </div>
 </div> 
+
+<div id="passcodeScreen" class="passcode-screen" style="display: none;">
+  <div class="passcode-content">
+    <div class="passcode-heart">💗</div>
+    <p class="passcode-small">A little secret, just for you...</p>
+    <h1>One Little Question, Butkii! ❤️</h1>
+    <p class="passcode-message">
+      To unlock your next surprise, enter your birthday! 🥹
+    </p>
+
+    <input
+      type="password"
+      id="passcodeInput"
+      placeholder="Enter your birthday"
+      maxlength="8"
+      inputmode="numeric"
+    />
+
+    <button id="unlockButton">Unlock My Surprise 💗</button>
+
+    <p id="passcodeError" style="display: none;">
+      Oops! Wrong passcode, Butkii! Try again, meri jaan. 💗
+    </p>
+  </div>
+</div>
+
 <div id="cakeScreen" class="cake-screen" style="display: none;">
   <div class="cake-content">
     <p class="cake-subtitle">One last birthday wish...</p>
@@ -241,7 +267,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true" width="15" height="15">
         <path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z" fill="currentColor" />
       </svg>
-      Again
+      Continue Your Surprise ❤️
     </button>
 
     <div class="grade" aria-hidden="true">
